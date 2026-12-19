@@ -1,0 +1,35 @@
+﻿Variable,Description
+Date,西元日期（YYYY-MM-DD）
+Passengers,官方全系統每日旅運人次
+Year,年度
+Month,月份
+Day,日
+Weekday,星期中文名稱
+IsHoliday,政府機關辦公日曆：1放假，0工作日
+DayType,Workday工作日、Holiday假日
+Season,Spring春3-5月；Summer夏6-8月；Autumn秋9-11月；Winter冬12-2月
+WeatherStationID,中央氣象署臺北測站466920
+RainTrace,1表示雨跡，0表示非雨跡；雨跡精確雨量未知
+RainDay,1為正雨量或雨跡，0為無雨
+RainGE1,每日累積雨量至少1mm為1，否則為0
+RainMM_LowerBound,日累積雨量mm；雨跡下界為0，不代表沒有降雨
+RainHours,日降雨持續時數
+TempMeanC,日平均氣溫（攝氏）
+TempMaxC,日最高氣溫（攝氏）
+WindMeanMS,日平均風速（m/s）
+SunshineHours,日照時數；來源旗標意義待核對，暫不進主要迴歸
+PressureHPa,日平均測站氣壓（hPa）
+RainGroup,研究分組（非官方氣象分級）：NoRain=無雨（沒有雨跡且記錄雨量為0）；Trace=雨跡（微量，精確雨量未知）；Light=小雨（有測量且0<雨量<10mm）；Moderate=中雨（10<=雨量<30mm）；Higher=較強降雨（雨量>=30mm）
+RainGroupOrder,"繪圖用順序：NoRain=0, Trace=1, Light=2, Moderate=3, Higher=4"
+Period,分析時段：2017-2019、2020-2022、2023-2025
+Exclude2020to2022,敏感度分析保留旗標：1為2017-2019或2023-2025
+Recent2023to2025,1為2023-2025年，否則0
+WeekdayNumber,星期一=1，星期日=7
+TimeIndex,從2017-01-01起算的連續日序號1至3287
+YearMonth,年月（YYYY-MM）
+RainSourceFlag,來源原始旗標 Precipitation.Accumulationf；未自行解釋其含義
+TempMeanSourceFlag,來源原始旗標 AirTemperature.Meanf；未自行解釋其含義
+WindSourceFlag,來源原始旗標 WindSpeed.Meanf；未自行解釋其含義
+SunshineSourceFlag,來源原始旗標 SunshineDuration.Totalf；未自行解釋其含義
+PressureSourceFlag,來源原始旗標 StationPressure.Meanf；未自行解釋其含義
+CoreFlagReview,雨量或平均氣溫來源旗標非零為1；不等於故障，僅供敏感度檢驗

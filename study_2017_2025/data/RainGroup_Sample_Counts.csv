@@ -1,0 +1,11 @@
+﻿RainGroup,RainGroupOrder,DayType,Days
+NoRain,0,Holiday,507
+NoRain,0,Workday,1020
+Trace,1,Holiday,141
+Trace,1,Workday,286
+Light,2,Holiday,260
+Light,2,Workday,576
+Moderate,3,Holiday,91
+Moderate,3,Workday,221
+Higher,4,Holiday,54
+Higher,4,Workday,131

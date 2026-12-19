@@ -1,0 +1,9 @@
+"Season","RainDefinition","TotalDays","RainDays","Percent"
+"Spring","RainDay",828,438,52.8985507246377
+"Spring","RainGE1",828,277,33.4541062801932
+"Summer","RainDay",828,426,51.4492753623188
+"Summer","RainGE1",828,330,39.8550724637681
+"Autumn","RainDay",819,441,53.8461538461538
+"Autumn","RainGE1",819,276,33.6996336996337
+"Winter","RainDay",812,455,56.0344827586207
+"Winter","RainGE1",812,230,28.3251231527094

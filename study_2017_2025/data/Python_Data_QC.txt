@@ -1,0 +1,34 @@
+﻿下雨了，你還搭捷運嗎？
+========== Python 最終資料品質檢查 ==========
+起始日期：2017-01-01
+結束日期：2025-12-31
+總天數：3287 / 3287
+資料欄位數：34
+重複日期：0
+正式分析表缺失值：0
+05與氣象、辦公日曆逐日交叉比對：通過
+全系統運量來源及日期檢查由05執行
+雨天（含雨跡）：1760
+雨跡天數：427
+雨量>=1 mm：1113
+核心氣象旗標非零待核對天數：3
+原始旗標意義仍待核對，不代表缺測或已核實品質。
+濕度、最低氣溫與短時最大雨量含原始缺測代碼，未納入主表。
+雨量分組：
+RainGroup  RainGroupOrder DayType  Days
+   NoRain               0 Holiday   507
+   NoRain               0 Workday  1020
+    Trace               1 Holiday   141
+    Trace               1 Workday   286
+    Light               2 Holiday   260
+    Light               2 Workday   576
+ Moderate               3 Holiday    91
+ Moderate               3 Workday   221
+   Higher               4 Holiday    54
+   Higher               4 Workday   131
+時間敏感度分組：
+Period
+2017-2019    1095
+2020-2022    1096
+2023-2025    1096
+注意：通過資料結構與來源一致性檢查，不代表已完成統計推論。

@@ -1,0 +1,6 @@
+﻿Field,NonZeroCount,Note
+RainSourceFlag,1,僅統計來源旗標，不代表缺測
+TempMeanSourceFlag,2,僅統計來源旗標，不代表缺測
+WindSourceFlag,3,僅統計來源旗標，不代表缺測
+SunshineSourceFlag,3287,僅統計來源旗標，不代表缺測
+PressureSourceFlag,2,僅統計來源旗標，不代表缺測
